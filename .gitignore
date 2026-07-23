@@ -1,0 +1,15 @@
+# Swift / SPM
+.build/
+.swiftpm/
+Package.resolved
+*.xcodeproj
+DerivedData/
+
+# Built app bundle
+Remote-bug.app/
+
+# macOS
+.DS_Store
+
+# SDD scratch
+.superpowers/
