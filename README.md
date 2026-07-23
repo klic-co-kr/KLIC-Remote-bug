@@ -1,6 +1,6 @@
 # Remote-bug
 
-![cover](docs/images/cover.png)
+![cover](docs/images/cover.gif)
 
 macOS 메뉴바 상주 앱. Windows→Mac 원격 데스크톱 세션에서 한/영 입력 전환이 씹히는 macOS 자체 버그를 우회합니다.
 
